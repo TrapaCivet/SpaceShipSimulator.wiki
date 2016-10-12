@@ -3,11 +3,15 @@
 
 Welcome to the SpaceShipSimulator wiki!
 
-*'''Modules'''
-**[[01_PowerModule]]
-**[[02_DataEntryModule]]
+1. Modules
+⋅⋅* [Power Module][01_PowerModule]
+⋅⋅* [Data Entry Module][02_DataEntryModule]
+2. Serial Protocol
+⋅⋅*. [Serial Protocol][Serial protocol Syntax]
+4. And another item.
 
-*'''Serial Protocol'''
-**[[Serial protocol Syntax]]
+
+#Serial Protocol
+*
 
 
